@@ -86,7 +86,7 @@ def migrate_json_to_sheets(json_file: str, credentials_file: str, spreadsheet_na
 
 if __name__ == "__main__":
     # Configuration
-    JSON_FILE = "Einheitung.json"
+    JSON_FILE = "json_Tips.json"
     CREDENTIALS_FILE = "super_save/ms-tips-482416-7b8d088e766d.json"  # UPDATE THIS!
     SPREADSHEET_NAME = "MS Tips"
 

@@ -1,9 +1,0 @@
-Mein Ziel ist es zwei mal in der Woche als lehrneinheit einen Tip im Zusammenhang mit folgenden Microsoft Tools zu erstellen: 
-Teams, Outlook (classic), Planner, Word, PowerPoint, Excel, SharePoint, OneNote.
-
-Schwierigkeit: Es sollte für alle etwas dabei haben... 
-Ich möchte für die eher weniger gut geschulten (also oftmals ältere Personen) einen Tip oder lehrnbeitrag haben und ich möchte einen für die bereits affinen Personen haben.
-
-Es muss mit maximal 7 Sätzen und zwei Screenshots erklärbar sein.
-
-Jeder Tip, soll mit einem Titel, einem

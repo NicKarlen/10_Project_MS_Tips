@@ -1,3 +1,0 @@
-Ich will einen Ideen Generator machen für Tipps und Tricks oder Lehreinheiten im Microsoft Umfeld machen.
-
-Momentan habe ich eine JSON datei die alle ideen enthält. Ich will eine Bibliotek machen in der die Ideen drin sind. Ich will per Knopfdruck neue Ideen generieren lassen und diese sehr praktisch selbst verifizieren. Es muss auch die Funktion geben, zu prüfen dann nicht Tipps mehrmals erstellt werden. Der prozess fürs review wird von mir gemacht. Das Modell soll aufgrund von meinen Feedbacks zu den verschiedenen Ideen besser verstehen welche ideen ich gut finde und welche nicht und sich so verbessern.
