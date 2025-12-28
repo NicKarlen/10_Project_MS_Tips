@@ -1,0 +1,422 @@
+[
+    {
+        "id": 1,
+        "tool": "Teams",
+        "titel": "Schnell stummschalten in Meetings",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Hintergrundgeräusche stören das Meeting, wenn man selbst nicht spricht.",
+            "anleitung": "Klicke während eines Anrufs oben in der Leiste auf das Mikrofon-Symbol. Ein durchgestrichenes Symbol bedeutet, dass man dich nicht hört. Klicke erneut darauf, um wieder zu sprechen. Alternativ kannst du die Leertaste gedrückt halten, um kurzzeitig die Stummschaltung aufzuheben."
+        },
+        "screenshots": [
+            "Ansicht der Symbolleiste mit aktivem Mikrofon",
+            "Ansicht der Symbolleiste mit durchgestrichenem Mikrofon"
+        ]
+    },
+    {
+        "id": 2,
+        "tool": "Excel",
+        "titel": "Daten blitzschnell ausfüllen (Blitzvorschau)",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Vornamen und Nachnamen mühsam aus einer Spalte in zwei trennen.",
+            "anleitung": "Schreibe in die Nachbarspalte händisch das gewünschte Ergebnis für die erste Zeile. Markiere die leere Zelle darunter und drücke die Tastenkombination 'Strg + E'. Excel erkennt das Muster und füllt den Rest der Liste automatisch aus. Das funktioniert auch für Datumsformate oder Telefonnummern."
+        },
+        "screenshots": [
+            "Beispieltabelle mit manuell ausgefüllter erster Zeile",
+            "Ergebnis nach Drücken von Strg + E"
+        ]
+    },
+    {
+        "id": 3,
+        "tool": "Outlook (classic)",
+        "titel": "E-Mails später senden",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Du arbeitest spät abends, möchtest den Kollegen aber erst morgens stören.",
+            "anleitung": "Erstelle deine E-Mail und klicke auf den Reiter 'Optionen'. Wähle dort die Schaltfläche 'Übermittlung verzögern'. Gib unter 'Nicht übermitteln vor' das gewünschte Datum und die Uhrzeit an. Klicke auf 'Schließen' und dann wie gewohnt auf 'Senden' – die Mail bleibt bis zum Termin im Postausgang."
+        },
+        "screenshots": [
+            "Reiter Optionen mit markiertem Button Übermittlung verzögern",
+            "Einstellungsfenster für Datum und Uhrzeit"
+        ]
+    },
+    {
+        "id": 4,
+        "tool": "Word",
+        "titel": "Navigationsbereich für lange Dokumente nutzen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Den Überblick in einem 50-seitigen Dokument verlieren.",
+            "anleitung": "Klicke im Reiter 'Ansicht' auf das Kontrollkästchen 'Navigationsbereich'. Links erscheint nun eine Liste aller Überschriften. Du kannst per Klick sofort zu Abschnitten springen. Zudem lassen sich ganze Kapitel per Drag-and-Drop im Verzeichnis verschieben, um den Text umzustrukturieren."
+        },
+        "screenshots": [
+            "Reiter Ansicht mit aktiviertem Navigationsbereich",
+            "Linke Seitenleiste mit Strukturübersicht"
+        ]
+    },
+    {
+        "id": 5,
+        "tool": "OneNote",
+        "titel": "Notizen diktieren statt tippen",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Schnell Gedanken festhalten, ohne lange auf der Tastatur zu schreiben.",
+            "anleitung": "Klicke im Reiter 'Start' ganz rechts auf das Mikrofon-Symbol 'Diktieren'. Sobald der rote Punkt erscheint, kannst du einfach sprechen. OneNote wandelt deine Sprache direkt in Text um. Satzzeichen kannst du einfach mitsprechen, zum Beispiel 'Punkt' oder 'Fragezeichen'."
+        },
+        "screenshots": [
+            "Reiter Start mit hervorgehobenem Diktier-Button",
+            "Aktive Diktier-Leiste mit Spracheinstellungen"
+        ]
+    },
+    {
+        "id": 6,
+        "tool": "PowerPoint",
+        "titel": "Der Morph-Effekt für flüssige Übergänge",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Animationen wirken oft abgehackt und unprofessionell.",
+            "anleitung": "Dupliziere eine Folie und verschiebe oder vergrößere die Objekte auf der zweiten Folie. Gehe dann auf den Reiter 'Übergänge' und wähle 'Morph' aus. PowerPoint berechnet nun automatisch eine fließende Bewegung zwischen den beiden Zuständen. Dies erzeugt einen cineastischen Effekt ohne Pfadanimationen."
+        },
+        "screenshots": [
+            "Zwei aufeinanderfolgende Folien in der Übersicht",
+            "Reiter Übergänge mit markiertem Morph-Effekt"
+        ]
+    },
+    {
+        "id": 7,
+        "tool": "Planner",
+        "titel": "Aufgaben per Drag-and-Drop verschieben",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Statusänderungen von Aufgaben wirken kompliziert.",
+            "anleitung": "Öffne deinen Plan in der Board-Ansicht. Klicke eine Aufgabenkarte mit der linken Maustaste an und halte sie gedrückt. Ziehe die Karte einfach in eine andere Spalte (Bucket), zum Beispiel von 'In Arbeit' zu 'Erledigt'. So bleibt das Team ohne Tipparbeit immer auf dem neuesten Stand."
+        },
+        "screenshots": [
+            "Board-Ansicht mit mehreren Buckets",
+            "Momentaufnahme einer gezogenen Aufgabenkarte"
+        ]
+    },
+    {
+        "id": 8,
+        "tool": "SharePoint",
+        "titel": "Benachrichtigungen bei Dateiänderungen aktivieren",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Man erfährt nicht, wenn ein Kollege ein wichtiges Dokument aktualisiert hat.",
+            "anleitung": "Markiere die gewünschte Datei in der SharePoint-Bibliothek. Klicke in der oberen Menüleiste auf die drei Punkte (...) und wähle 'Mich benachrichtigen'. Wähle aus, ob du bei allen Änderungen oder nur bei neuen Dateien informiert werden willst. Du erhältst dann automatisch eine E-Mail bei jeder Bearbeitung."
+        },
+        "screenshots": [
+            "Drei-Punkte-Menü bei einer Datei",
+            "Konfigurationsfenster für die Benachrichtigungseinstellungen"
+        ]
+    },
+    {
+        "id": 9,
+        "tool": "Teams",
+        "titel": "Nachrichten als ungelesen markieren",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Eine Nachricht gelesen, aber gerade keine Zeit zum Antworten.",
+            "anleitung": "Fahre mit der Maus über die Nachricht in deinem Chat. Klicke auf die drei Punkte (...) für 'Weitere Optionen'. Wähle 'Als ungelesen markieren' aus. Der Chat wird nun wieder fett hervorgehoben und erinnert dich später daran, noch zu reagieren."
+        },
+        "screenshots": [
+            "Optionsmenü einer einzelnen Chat-Nachricht",
+            "Fett markierter Chat-Eintrag in der Liste"
+        ]
+    },
+    {
+        "id": 10,
+        "tool": "Outlook (classic)",
+        "titel": "Quicksteps für Routineaufgaben nutzen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "E-Mails immer wieder manuell in denselben Ordner verschieben und als gelesen markieren.",
+            "anleitung": "Klicke im Reiter 'Start' im Bereich 'Quicksteps' auf 'Neu erstellen'. Wähle Aktionen wie 'In Ordner verschieben' und 'Als gelesen markieren' aus. Gib dem Schritt einen Namen und speichere ihn. Ab jetzt reicht ein einziger Klick auf diesen Quickstep, um alle definierten Aktionen gleichzeitig auszuführen."
+        },
+        "screenshots": [
+            "Quicksteps-Bereich im Outlook-Menüband",
+            "Erstellungsfenster für einen neuen Quickstep"
+        ]
+    },
+    {
+        "id": 11,
+        "tool": "Teams",
+        "titel": "Wichtige Chats oben anheften",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Oft genutzte Chats verschwinden in der langen Liste nach unten.",
+            "anleitung": "Klicke mit der rechten Maustaste auf den Namen der Person oder Gruppe in deiner Chat-Liste. Wähle im Menü die Option 'Anheften' aus. Der Chat erscheint nun dauerhaft ganz oben in einem eigenen Bereich. So hast du deine wichtigsten Kontakte immer sofort im Blick, ohne suchen zu müssen."
+        },
+        "screenshots": [
+            "Rechtsklick-Menü auf einem Chat-Partner",
+            "Ansicht der angehefteten Chats am oberen Listenrand"
+        ]
+    },
+    {
+        "id": 12,
+        "tool": "SharePoint",
+        "titel": "Frühere Dateiversionen wiederherstellen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Eine Datei wurde falsch bearbeitet und die alte Version wird benötigt.",
+            "anleitung": "Klicke in der SharePoint-Bibliothek auf die drei Punkte (...) neben dem Dateinamen. Wähle 'Versionsverlauf' aus der Liste. Ein Fenster öffnet sich mit allen bisherigen Speicherzeitpunkten. Klicke auf den Pfeil neben dem Datum der gewünschten Version und wähle 'Wiederherstellen', um sie zur aktuellen Version zu machen."
+        },
+        "screenshots": [
+            "Menüpunkt Versionsverlauf bei einer Datei",
+            "Liste der Zeitstempel mit Wiederherstellungs-Option"
+        ]
+    },
+    {
+        "id": 13,
+        "tool": "Teams",
+        "titel": "Nachrichten formatieren für bessere Lesbarkeit",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Lange Texte im Chat wirken unübersichtlich und wie eine Textwüste.",
+            "anleitung": "Klicke unter dem Eingabefeld auf das 'A'-Symbol mit dem Stift (Formatieren). Nun öffnet sich ein größeres Fenster, in dem du Fettdruck, Listen oder Aufzählungspunkte nutzen kannst. Du kannst hier auch einen Betreff hinzufügen, um das Thema klar zu benennen. Drücke am Ende auf den Papierflieger zum Absenden."
+        },
+        "screenshots": [
+            "Hervorgehobenes Formatierungs-Symbol unter dem Chat",
+            "Erweitertes Eingabefeld mit Fettschrift und Aufzählung"
+        ]
+    },
+    {
+        "id": 14,
+        "tool": "SharePoint",
+        "titel": "Bibliotheken mit dem Windows Explorer synchronisieren",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Das Arbeiten im Browser ist für viele Dateien zu umständlich.",
+            "anleitung": "Öffne die gewünschte SharePoint-Bibliothek im Browser. Klicke oben in der Menüleiste auf die Schaltfläche 'Synchronisieren'. Dein OneDrive-Client verbindet sich nun mit SharePoint. Ab sofort findest du alle Dokumente direkt in deinem gewohnten blauen Ordner im Windows Explorer wieder."
+        },
+        "screenshots": [
+            "Schaltfläche Synchronisieren in der SharePoint-Leiste",
+            "Ansicht der SharePoint-Ordner im Windows Explorer"
+        ]
+    },
+    {
+        "id": 15,
+        "tool": "Teams",
+        "titel": "Den Hintergrund in Videogesprächen ändern",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Das private Home-Office oder ein unaufgeräumtes Büro soll nicht sichtbar sein.",
+            "anleitung": "Klicke vor oder während eines Meetings auf 'Videoeffekte' oder die drei Punkte und 'Hintergrundeffekte'. Wähle 'Weichzeichnen', um den Hintergrund unscharf zu machen. Alternativ kannst du ein vorgefertigtes Bild wie ein modernes Büro auswählen. Klicke auf 'Übernehmen', um die Änderung für alle Teilnehmer zu aktivieren."
+        },
+        "screenshots": [
+            "Menü für Hintergrundeinstellungen",
+            "Vorschau mit weichgezeichnetem Hintergrund"
+        ]
+    },
+    {
+        "id": 16,
+        "tool": "SharePoint",
+        "titel": "Benutzerdefinierte Spalten für Metadaten erstellen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Dateinamen allein reichen nicht aus, um Dokumente sinnvoll zu sortieren.",
+            "anleitung": "Klicke in der Bibliothek oben rechts auf '+ Spalte hinzufügen'. Wähle einen Typ aus, zum Beispiel 'Auswahl' für Statuswerte (Offen, Erledigt). Gib der Spalte einen Namen und definiere die Antwortmöglichkeiten. Nun kannst du jede Datei kategorisieren und die Liste nach diesen Werten filtern oder gruppieren."
+        },
+        "screenshots": [
+            "Menü zum Hinzufügen einer neuen Spalte",
+            "Eingabemaske für Spaltenname und Auswahlwerte"
+        ]
+    },
+    {
+        "id": 17,
+        "tool": "Teams",
+        "titel": "Pop-out: Chats in separaten Fenstern öffnen",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Man muss ständig zwischen verschiedenen Chats und Teams-Kanälen hin- und herklicken.",
+            "anleitung": "Doppelklicke in der Chat-Liste auf das Bild oder den Namen eines Kollegen. Alternativ klickst du auf das kleine Quadrat mit dem Pfeil oben rechts in einem aktiven Chat. Der Chat öffnet sich in einem eigenen Fenster. Dieses kannst du auf einen zweiten Monitor schieben und parallel in Teams weiterarbeiten."
+        },
+        "screenshots": [
+            "Pop-out Symbol in der oberen rechten Ecke des Chats",
+            "Zwei separate Teams-Fenster nebeneinander"
+        ]
+    },
+    {
+        "id": 18,
+        "tool": "SharePoint",
+        "titel": "Dateien exklusiv auschecken zur Bearbeitung",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Mehrere Personen bearbeiten gleichzeitig eine Datei, was zu Konflikten führt.",
+            "anleitung": "Markiere die Datei, klicke auf die drei Punkte (...) und wähle unter 'Mehr' die Option 'Auschecken'. Ein kleiner roter Pfeil am Symbol zeigt nun anderen, dass du die Datei exklusiv bearbeitest. Andere können die Datei währenddessen nur lesen. Vergiss nicht, die Datei nach Abschluss wieder 'Einzuchecken', damit andere weiterarbeiten können."
+        },
+        "screenshots": [
+            "Pfad zum Menüpunkt Auschecken",
+            "Datei-Icon mit dem roten Auschecken-Symbol"
+        ]
+    },
+    {
+        "id": 19,
+        "tool": "Teams",
+        "titel": "Status manuell setzen (z.B. 'Nicht stören')",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Ständige Benachrichtigungen unterbrechen die Konzentration bei wichtigen Aufgaben.",
+            "anleitung": "Klicke oben rechts auf dein Profilbild oder deine Initialen. Klicke auf deinen aktuellen Status (z.B. Verfügbar) und wähle 'Nicht stören'. In diesem Modus werden alle Chat-Popups unterdrückt, außer von Personen mit Prioritätszugriff. Ein kleiner roter Kreis mit weißem Balken signalisiert Kollegen, dass du gerade fokussiert arbeitest."
+        },
+        "screenshots": [
+            "Profilmenü mit der Status-Auswahl",
+            "Symbol für den Modus Nicht stören"
+        ]
+    },
+    {
+        "id": 20,
+        "tool": "SharePoint",
+        "titel": "Ansichten speichern und teilen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Filter müssen jedes Mal neu eingestellt werden, wenn man die Bibliothek besucht.",
+            "anleitung": "Filtere und sortiere deine Liste so, wie du sie täglich brauchst. Klicke oben rechts auf das Ansichten-Menü (meist 'Alle Dokumente') und wähle 'Ansicht speichern unter'. Gib der Ansicht einen Namen und entscheide, ob sie öffentlich für alle oder privat sein soll. Du kannst diese Ansicht nun jederzeit mit einem Klick wieder aufrufen."
+        },
+        "screenshots": [
+            "Dropdown-Menü der Ansichten",
+            "Speicherdialog für die neue Ansicht"
+        ]
+    },
+    {
+        "id": 21,
+        "tool": "Teams",
+        "titel": "Nachrichten speichern (Lesezeichen setzen)",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Eine wichtige Information in einem Chat geht im Verlauf unter.",
+            "anleitung": "Fahre mit der Maus über die Nachricht und klicke auf die drei Punkte (...). Wähle 'Diese Nachricht speichern'. Um deine gespeicherten Nachrichten wiederzufinden, klicke oben rechts auf dein Profilbild und wähle 'Gespeichert'. Hier hast du eine chronologische Liste aller markierten Informationen."
+        },
+        "screenshots": [
+            "Menüpunkt Diese Nachricht speichern",
+            "Liste der gespeicherten Elemente im Profilbereich"
+        ]
+    },
+    {
+        "id": 22,
+        "tool": "SharePoint",
+        "titel": "E-Mail-Link zu einer Datei senden",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Das Versenden von Dateianhängen füllt das Postfach und führt zu Dateikopien.",
+            "anleitung": "Klicke in SharePoint neben der Datei auf das 'Teilen'-Symbol (Pfeil nach rechts). Gib den Namen des Empfängers ein oder kopiere den Link. Du kannst einstellen, ob der Empfänger die Datei nur lesen oder auch bearbeiten darf. So arbeiten alle immer am selben Originaldokument statt an Kopien."
+        },
+        "screenshots": [
+            "Teilen-Dialogfeld mit Empfängereingabe",
+            "Berechtigungseinstellungen für den Link"
+        ]
+    },
+    {
+        "id": 23,
+        "tool": "Teams",
+        "titel": "Direktbefehle über die Suchleiste nutzen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Die Navigation durch Menüs dauert oft zu lange.",
+            "anleitung": "Klicke oben in die Suchleiste und tippe einen Schrägstrich '/' ein. Es erscheint eine Liste von Befehlen wie '/verfügbar', '/ungelesen' oder '/gehezu'. Tippe zum Beispiel '/anruf' gefolgt vom Namen, um sofort jemanden anzurufen. Diese Kürzel sparen enorm viel Zeit im Arbeitsalltag."
+        },
+        "screenshots": [
+            "Suchleiste mit eingeblendeter Befehlsliste",
+            "Beispiel für den Befehl /ungelesen"
+        ]
+    },
+    {
+        "id": 24,
+        "tool": "SharePoint",
+        "titel": "Den Papierkorb für gelöschte Dateien nutzen",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Eine Datei wurde versehentlich gelöscht und scheint weg zu sein.",
+            "anleitung": "Klicke im linken Navigationsmenü deiner SharePoint-Seite auf 'Papierkorb'. Dort werden alle gelöschten Elemente für 93 Tage aufbewahrt. Markiere die Datei, die du retten möchtest, und klicke oben auf 'Wiederherstellen'. Die Datei wird sofort an ihren ursprünglichen Speicherort zurückgelegt."
+        },
+        "screenshots": [
+            "Navigationsleiste mit markiertem Papierkorb",
+            "Schaltfläche Wiederherstellen im Papierkorb"
+        ]
+    },
+    {
+        "id": 25,
+        "tool": "Teams",
+        "titel": "Teams-Besprechung direkt aus Outlook planen",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Extra in Teams wechseln zu müssen, um einen Termin zu erstellen.",
+            "anleitung": "Öffne deinen Outlook-Kalender und klicke auf 'Neue Teams-Besprechung'. Füge Teilnehmer und Betreff hinzu und klicke auf 'Senden'. Der Link zum Beitreten wird automatisch in die Einladung eingefügt. So bleibt dein Kalender synchron und jeder weiß sofort, wo das Meeting stattfindet."
+        },
+        "screenshots": [
+            "Outlook-Menüband mit Teams-Besprechung-Button",
+            "Terminfenster mit generiertem Teams-Link"
+        ]
+    },
+    {
+        "id": 26,
+        "tool": "SharePoint",
+        "titel": "Elemente in Listen gruppieren",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Lange Listen in SharePoint sind schwer zu überblicken.",
+            "anleitung": "Klicke auf den Spaltenkopf einer Kategorie, zum Beispiel 'Abteilung'. Wähle im Menü die Option 'Gruppieren nach [Spaltenname]'. SharePoint unterteilt die Liste nun in aufklappbare Bereiche. Das macht besonders bei großen Datenmengen die Struktur sofort sichtbar und navigierbar."
+        },
+        "screenshots": [
+            "Menü am Spaltenkopf",
+            "Ansicht der gruppierten SharePoint-Liste"
+        ]
+    },
+    {
+        "id": 27,
+        "tool": "Teams",
+        "titel": "Hand heben in Meetings",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "In großen Meetings ist es schwierig, sich zu Wort zu melden, ohne andere zu unterbrechen.",
+            "anleitung": "Klicke während des Meetings in der oberen Leiste auf das Smiley-Symbol 'Reaktionen'. Wähle dort das Hand-Symbol aus. Neben deinem Namen erscheint nun ein kleines Hand-Icon für alle Teilnehmer. Der Organisator sieht, dass du etwas sagen möchtest, und kann dich gezielt ansprechen."
+        },
+        "screenshots": [
+            "Reaktions-Menü mit dem Hand-Symbol",
+            "Galerieansicht mit erhobener gelber Hand"
+        ]
+    },
+    {
+        "id": 28,
+        "tool": "SharePoint",
+        "titel": "Websites als Favoriten (Folgen) markieren",
+        "level": "Einsteiger",
+        "body": {
+            "problem": "Man arbeitet auf vielen verschiedenen SharePoint-Seiten und findet sie nicht wieder.",
+            "anleitung": "Gehe auf die Startseite der SharePoint-Seite, die du oft besuchst. Klicke oben rechts auf den Stern mit der Aufschrift 'Folgen'. Ab jetzt erscheint diese Seite direkt auf deiner SharePoint-Startseite im Bereich 'Folge ich'. Das spart das mühsame Suchen über die globale Suche."
+        },
+        "screenshots": [
+            "Stern-Symbol Folgen in der oberen Ecke",
+            "SharePoint-Startseite mit der Liste gefolgter Seiten"
+        ]
+    },
+    {
+        "id": 29,
+        "tool": "Teams",
+        "titel": "Umfragen (Polls) in Chats nutzen",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Die Abstimmung über einen Termin oder eine Entscheidung im Chat ist chaotisch.",
+            "anleitung": "Klicke unter dem Chat-Eingabefeld auf die drei Punkte (...) und suche nach der App 'Polls' oder 'Forms'. Erstelle eine Frage und gib die Antwortmöglichkeiten vor. Sende die Umfrage ab – die Ergebnisse werden in Echtzeit grafisch dargestellt. So hast du innerhalb von Sekunden ein klares Meinungsbild der Gruppe."
+        },
+        "screenshots": [
+            "App-Auswahl unter dem Chat für Polls",
+            "Fertig erstellte Umfrage im Chatverlauf"
+        ]
+    },
+    {
+        "id": 30,
+        "tool": "SharePoint",
+        "titel": "Inhalte hervorheben mit dem Highlight-Webpart",
+        "level": "Fortgeschritten",
+        "body": {
+            "problem": "Wichtige Neuigkeiten gehen auf der SharePoint-Startseite unter.",
+            "anleitung": "Klicke auf 'Bearbeiten' oben rechts auf der SharePoint-Seite. Fahre mit der Maus über einen Bereich und klicke auf das '+' zum Hinzufügen eines Webparts. Suche nach 'Hervorgehobene Inhalte' und konfiguriere die Quelle (z.B. Dokumente oder News). Veröffentliche die Seite neu, um die dynamische Liste für alle sichtbar zu machen."
+        },
+        "screenshots": [
+            "Webpart-Auswahlmenü im Bearbeitungsmodus",
+            "Konfigurationsmenü für hervorgehobene Inhalte"
+        ]
+    }
+]

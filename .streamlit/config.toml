@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#0078D4"  # Microsoft blue
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F2F1"
+textColor = "#323130"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false
